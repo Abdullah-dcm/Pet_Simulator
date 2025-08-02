@@ -4,13 +4,13 @@
 #std = ["aminah", "abdullah", "haris"]
 #print(std)
 
-n=input("enter a number")
+n = int(input("enter a number"))
 
-for i (n range(11):
-  if i  == 0
+for i in range(11):
+  if i == 0:
     continue
   result = n * i
-  print(n, "x", i , "=", result)
+  print(n, "x", i, "=", result)
 
 
 
