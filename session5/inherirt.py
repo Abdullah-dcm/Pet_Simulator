@@ -10,12 +10,10 @@ class SmartDevice:
             print(f"Device {self.device_id} turned on")
         else:
             print(f"Device {self.device_id} turned off")
-
-# Example usage
-if __name__ == "__main__":
-    device1 = SmartDevice("001")
-    device2 = SmartDevice("002")
-    
-    device1.toggle()  # Turn on device 001
-    device2.toggle()  # Turn on device 002
-    device1.toggle()  # Turn off device 001
+class SmartFan(SmartDevice):
+    def __init__(self, device_id):
+      self.speed = 1
+      super().__init__(device_id)
+  def __init__(self, device_id):
+    self.speed = 1
+    super().__init__(device_id)
