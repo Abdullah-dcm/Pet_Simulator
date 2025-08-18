@@ -33,15 +33,6 @@ button.pack(pady=10)
 status_button = tk.Button(window, text="Show Status", command=lambda: label.config(text=my_pet.get_status()))
 status_button.pack(pady=10)
 
-
-def create_pet():
-    global pet 
-    name = name_pet.get()
-    species = species_pet.get()
-    pet = Pet(name, species)
-    status1_label.config(text=f"Pet created: {pet.name} the {pet.species}")
-
-
 status1_label = tk.Label(window, text="No pet was created")
 status1_label.pack(pady=10)
 
