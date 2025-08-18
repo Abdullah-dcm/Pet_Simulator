@@ -23,4 +23,9 @@ species_label.pack()
 species_pet = tk.Entry(window)
 species_pet.pack()
 
+
+button = tk.Button(window, text="Create Pet", command=lambda: create_pet(name_pet.get(), species_pet.get()))
+button.pack(pady=10)
+
+
 window.mainloop()
