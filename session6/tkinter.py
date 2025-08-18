@@ -9,10 +9,32 @@ window.title("Pet Game")
 window.geometry("500x300")
 
 # Add a label to display pet information
-pet_label = tk.Label(window, text=f"Pet: {my_pet.name} ({my_pet.species})")
-pet_label.pack(pady=20)
+label = tk.Label(window, text="Welcome to the Pet Game!", font=("Arial", 16))
+label.pack(pady=5)
 
-status_label = tk.Label(window, text=my_pet.get_status())
-status_label.pack(pady=10)
+name_lable = tk.Label(window, text="Pet Name")
+name_lable.pack()                      
+name_pet = tk.Entry(window)
+name_pet.pack()
+
+
+species_lable = tk.Label(window, text="Pet Species")
+species_lable.pack()                      
+species_pet = tk.Entry(window)
+species_pet.pack()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 window.mainloop()
