@@ -1,5 +1,5 @@
 class Pet:
-  def _init_(self, name, species):
+  def __init__(self, name, species):
       self.name = name
       self.species = species
       self.hunger = 5
