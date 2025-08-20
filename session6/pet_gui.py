@@ -3,21 +3,18 @@ from pet_model import Pet
 import os
 import sys
 
+window = tk.Tk()
+window.title("Pet Game")
+window.geometry("500x300")
+
 # Set display for remote/VPN connections
 if 'DISPLAY' not in os.environ:
     os.environ['DISPLAY'] = ':0'
-
-try:
+pet_listbox = tk.Listbox(window)
+pet=None
     # Create a pet instance to use the imported class
-    my_pet = Pet("Buddy", "Dog")
 
-    window = tk.Tk()
-    window.title("Pet Game")
-    window.geometry("500x300")
-except tk.TclError as e:
-    print("Error: Cannot create GUI display. This might be due to VPN/remote connection issues.")
-    print("Try using the command line version instead or check your display settings.")
-    sys.exit(1)
+
 
 # Add a label to display pet information
 label = tk.Label(window, text="Welcome to the Pet Game!", font=("Arial", 16))
@@ -37,6 +34,10 @@ def create_pet(name, species):
     global my_pet
     if name and species:
         my_pet = Pet(name, species)
+        pet_listbox.insert(tk.END,pet.name)
+        name_pet.delete(0, tk.END)
+        species_pet.delete(0, tk.END)
+        
         label.config(text=f"Pet created: {my_pet.name} the {my_pet.species}")
         status1_label.config(text=my_pet.get_status())
     else:
@@ -75,4 +76,10 @@ rest_button.pack(pady=10)
 
 
 
+status1_label
+
 window.mainloop()
+
+
+
+
