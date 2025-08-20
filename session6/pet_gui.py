@@ -3,7 +3,7 @@ import tkinter as tk
 from pet_model import Pet
 import os
 import sys
-from utils import save_pets, load_pets
+from uttils import save_pets, load_pets
 
 window = tk.Tk()
 window.title("Pet Game")
