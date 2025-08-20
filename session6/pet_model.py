@@ -23,3 +23,15 @@ class Pet:
 
   def get_status(self):
       return f"Species: {self.species} | Hunger: {self.hunger} | Energy: {self.energy} | Happiness: {self.happiness}"
+
+  def to_csv(self):
+      return f"{self.name},{self.species},{self.hunger},{self.energy},{self.happiness}"
+
+  @classmethod
+  def from_csv(cls, line):
+      parts = line.strip().split(',')
+      pet = cls(parts[0], parts[1])
+      pet.hunger = int(parts[2])
+      pet.energy = int(parts[3])
+      pet.happiness = int(parts[4])
+      return pet
