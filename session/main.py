@@ -14,33 +14,3 @@ print(feed_animal(animal1["name"]))
 
 animals = [animal1, animal2]
 print_animal_sounds(animals)
-
-
-
-
-
-
-
-
-
-
-print("._.")
-print(":)")
-print(":(")
-print("T-T")
-print(".-.")
-print(")-(")
-print(":3")
-print("")
-print("")
-print("")
-print("")
-print("")
-print("")
-print("")
-print("")
-
-
-
-
-

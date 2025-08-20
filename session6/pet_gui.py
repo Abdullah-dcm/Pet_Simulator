@@ -75,10 +75,4 @@ rest_button.pack(pady=10)
 
 
 
-try:
-    window.mainloop()
-except KeyboardInterrupt:
-    print("\nGame closed by user")
-except Exception as e:
-    print(f"An error occurred: {e}")
-    print("The GUI may not be compatible with your current connection setup.")
+window.mainloop()
