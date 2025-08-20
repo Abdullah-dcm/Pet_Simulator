@@ -85,14 +85,18 @@ def save_to_file():
 
 def load_from_file():
     global selected_pet, pets
-    pet_listbox.delete(0, tk.END)
-    selected_pet = None
-    loaded = load_pets("pets.txt")
     pets.clear()
+    pet_listbox.delete(0, tk.END)
+    pet = None
+    loaded = load_pets("pets.txt")
     pets.extend(loaded)
+    status1_label.config(text="Pets are loaded in listbox")
     for pet in pets:
         pet_listbox.insert(tk.END, pet.name)
-    status1_label.config(text="Pets are loaded in listbox")
+    
+window = tk.Tk()
+window.title("Pet Game")
+window.geometry("500x500")
 
 button = tk.Button(window, text="Create Pet", command=create_pet)
 button.pack(pady=10)
