@@ -34,7 +34,7 @@ def create_pet(name, species):
     global my_pet
     if name and species:
         my_pet = Pet(name, species)
-        pet_listbox.insert(tk.END,pet.name)
+        pet_listbox.insert(tk.END, my_pet.name)
         name_pet.delete(0, tk.END)
         species_pet.delete(0, tk.END)
         
