@@ -4,11 +4,11 @@ from pet_model import Pet
 import os
 import sys
 sys.path.append(os.path.dirname(os.path.dirname(__file__)))
-from utils import save_pets, load_pets
+from session6.utils import save_pets, load_pets
 
 window = tk.Tk()
 window.title("Pet Game")
-window.geometry("500x300")
+window.geometry("500x500")
 
 # Set display for remote/VPN connections
 if 'DISPLAY' not in os.environ:
@@ -46,7 +46,7 @@ def select_pet(event):
 pet_listbox.bind('<<ListboxSelect>>', select_pet)
 
 def create_pet():
-    global my_pet
+    global my_pet, selected_pet
     name = name_pet.get()
     species = species_pet.get()
     if name and species:
@@ -93,10 +93,6 @@ def load_from_file():
     status1_label.config(text="Pets are loaded in listbox")
     for pet in pets:
         pet_listbox.insert(tk.END, pet.name)
-    
-window = tk.Tk()
-window.title("Pet Game")
-window.geometry("500x500")
 
 button = tk.Button(window, text="Create Pet", command=create_pet)
 button.pack(pady=10)
