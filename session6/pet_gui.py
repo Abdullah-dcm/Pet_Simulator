@@ -3,6 +3,7 @@ import tkinter as tk
 from pet_model import Pet
 import os
 import sys
+sys.path.append(os.path.dirname(os.path.dirname(__file__)))
 from utils import save_pets, load_pets
 
 window = tk.Tk()
