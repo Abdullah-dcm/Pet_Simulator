@@ -123,4 +123,7 @@ save_button.pack(pady=10)
 load_button = tk.Button(window, text="Load Pets", command=load_from_file)
 load_button.pack(pady=10)
             
+
+
+
 window.mainloop()
